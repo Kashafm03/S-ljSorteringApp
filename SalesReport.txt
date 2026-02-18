@@ -1,0 +1,11 @@
+Sorterad försäljningsdata:
+Shafia Abbasi 1234567890 Göteborg 500
+Kashaf Mahmood 0304144249 Stockholm 200
+Rabbia Abbasi 6758493021 Umeå 150
+Tayyab Mahmood 5678904321 Luleå 51
+Tahir Yasin 0987654321 Skövde 12
+
+1 säljare sålde under 50 artiklar
+1 säljare sålde mellan 50-99 artiklar
+1 säljare sålde mellan 100-199 artiklar
+2 säljare sålde över 199 artiklar
